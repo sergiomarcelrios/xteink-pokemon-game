@@ -1,0 +1,21 @@
+# Third-party notices
+
+This project is built from the MIT-licensed [CrossInk](https://github.com/uxjulia/CrossInk) firmware, which is based on the MIT-licensed [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader). The inherited [MIT License](LICENSE) remains with the firmware source.
+
+[Joshua Miller's CrossPoint Reader Companion](https://github.com/JoshuaMillerCode/crosspoint-reader-companion), also MIT-licensed, inspired the reading-companion behavior.
+
+The X4 Pro Game Boy emulator uses [Peanut-GB](https://github.com/deltabeard/Peanut-GB) by Mahyar Koshkouei (MIT, with parts from SameBoy by Lior Halphon; see `lib/PeanutGB/src/peanut_gb.h`), and its game screen started from the MIT-licensed [Ink-boy](https://github.com/hellominecraft913-dev/Ink-boy) CrossInk fork.
+
+Bluetooth on the X4 Pro uses [NimBLE-Arduino](https://github.com/h2zero/NimBLE-Arduino) by h2zero (Apache License 2.0, downloaded at build time) through the FreeInk SDK's BleKeyboardHost; reading a controller in the Game Boy follows Ink-boy. On the X3/X4, `scripts/patch_arduino_ble_controller.py` and the Bluetooth SDK settings come from the MIT-licensed [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) 2.0.
+
+Artwork provenance:
+
+- Pokémon menu sprites: [PokeAPI Sprites](https://github.com/PokeAPI/sprites), revision `4bc9d60186fe2e499ee2f3d4d1b796806cb99a67`
+- Evolution-stone sprites: [PokéSprite](https://github.com/msikma/pokesprite), revision `c5aaa610ff2acdf7fd8e2dccd181bca8be9fcb3e`
+- Pokédex cards: [dmellok / u/xDaftTurtle](https://github.com/dmellok), shared in [this Reddit thread](https://www.reddit.com/r/XTEINK/comments/1ve0pr4/comment/p1lpy0w/?context=3) and created with [Tesserae](https://github.com/dmellok/tesserae)
+
+PokeAPI Sprites states that its repository is CC0 while separately noting that Pokémon image content belongs to The Pokémon Company and is not rights-cleared by the repository. PokéSprite applies MIT to its code and non-art materials while identifying the sprite artwork as © Nintendo/Creatures Inc./GAME FREAK Inc. The Pokédex-card download did not include an explicit redistribution license.
+
+See [Rights and attribution](RIGHTS_AND_ATTRIBUTION.md) for the project disclaimer and removal process.
+
+The Extras layer (`lib/Pokemon/PokemonExtras*`, `src/pokemon/PokemonExtras*`, `src/pokemon/PokemonServiceExtras.cpp`, `src/activities/boot_sleep/PartySleepScreen.*`, `test/pokemon_extras*`, `docs/extras/`) and the changes around it are Copyright (c) 2026 Sergio Rios, under the same MIT License.
